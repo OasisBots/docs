@@ -2,7 +2,7 @@
 
 Send a link to [@OasisDownloadBot](https://t.me/OasisDownloadBot), pick a format, get the file.
 
-[العربية](README.ar.md) · [Usage](#usage) · [Sources](#sources) · [Commands](#commands) · [Limits](#limits) · [Proxy](#proxy) · [Errors](#errors) · [Data](#data)
+[العربية](README.ar.md) · [Usage](#usage) · [Sources](#sources) · [Commands](#commands) · [Limits](#limits) · [Invites](#invites) · [Proxy](#proxy) · [Errors](#errors) · [Data](#data)
 
 ## Usage
 
@@ -46,6 +46,7 @@ Not supported: live streams, DRM, private or paid content.
 | `/settings` | Auto-download, iPhone-compatible video, captions |
 | `/proxy` | Set or remove your proxy |
 | `/plan` | Usage, limits, prices |
+| `/invite` | Your invite link and points |
 | `/language` | 30 languages |
 | `/report` | Send a problem to an admin |
 | `/paysupport` | Payment problems and refunds |
@@ -65,6 +66,27 @@ Not supported: live streams, DRM, private or paid content.
 2 GB is Telegram's limit for bots. Failed and cancelled jobs do not count as traffic. Limits can change; `/plan` is authoritative.
 
 Payment is in Telegram Stars. The 30-day plan renews automatically until you stop it in `/plan`. Longer plans are paid once.
+
+## Invites
+
+Points are paid for use, not for opened links. `/invite` shows your link and balance.
+
+| Your friend | You get |
+|---|--:|
+| Receives a first file | 1 |
+| Downloads again on another day, within 30 days | 2 |
+| Pays for the first time | 1 per 10 ⭐ |
+
+| Points | Premium days |
+|--:|--:|
+| 10 | 3 |
+| 30 | 10 |
+| 80 | 30 |
+
+- A new friend starts with 3 points, credited with the first file.
+- Each person counts once, also after `/delete_me`.
+- At most 90 points from friends' files in 30 days. Purchases are not capped.
+- A refunded purchase takes its points back.
 
 ## Proxy
 
@@ -99,7 +121,7 @@ The proxy operator can see which hosts are contacted. Use one you trust.
 
 - **Stored:** Telegram ID, name, language, settings, links, button presses, file history. Files are cached without your name.
 - **Deleted by `/delete_me`:** all of the above except cached files. An active subscription is lost.
-- **Kept:** payment records (needed for refunds), 7-day traffic counter, encrypted backups made earlier.
+- **Kept:** payment records (needed for refunds), 7-day traffic counter, encrypted backups made earlier, your bare ID (so an invitation counts once).
 - **Scanning:** every file is checked for malware before delivery. Harmful files are blocked.
 
 ## Legal
