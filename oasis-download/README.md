@@ -2,7 +2,7 @@
 
 Send a link to [@OasisDownloadBot](https://t.me/OasisDownloadBot), pick a format, get the file.
 
-[العربية](README.ar.md) · [Usage](#usage) · [Sources](#sources) · [Commands](#commands) · [Limits](#limits) · [Invites](#invites) · [Proxy](#proxy) · [Errors](#errors) · [Data](#data)
+[العربية](README.ar.md) · [Usage](#usage) · [Groups](#groups) · [Sources](#sources) · [Commands](#commands) · [Limits](#limits) · [Invites](#invites) · [Proxy](#proxy) · [Errors](#errors) · [Data](#data)
 
 ## Usage
 
@@ -20,6 +20,21 @@ The bot replies with the available formats:
 | Direct file URL | The file, unchanged |
 
 Up to 10 links per message. To skip the format step, turn on auto-download in `/settings`.
+
+## Groups
+
+Add [@OasisDownloadBot](https://t.me/OasisDownloadBot) to a group.
+
+| Send | Get |
+|---|---|
+| `/get <link>` | Video or file |
+| `/mp3 <link>` | Audio only |
+| `/get` or `/mp3` as a reply to a message with a link | The same |
+
+- Video comes in up to 720p. For other qualities use the private chat.
+- The bot does not read other messages.
+- Limits are those of the person who asks. Only that person can cancel.
+- Folders, playlists and torrents: private chat only.
 
 ## Sources
 
